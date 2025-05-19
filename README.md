@@ -1,4 +1,4 @@
-#### Hi, there! I am Jasper Quartarolo, a web developer who has been climbing GitHub Mountain for only 1 year 🌛
+#### Hi, there! I am Jasper Quartarolo, a web developer who has been climbing GitHub Mountain for only 2 years 🌛
 
 <h4 style="font-size:20px;">
   My stats:
