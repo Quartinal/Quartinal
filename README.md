@@ -5,7 +5,7 @@
 
   <p><samp>here are some interesting things about me:</samp></p>
 
-  <p>i'm mainly a cat lover, but also a fan non-noisy dogs such as chihuahuas!</p>
+  <p>i'm mainly a cat lover, but also am a fan of non-noisy dogs such as chihuahuas!</p>
 
   <p>i really adore fedora linux, but am also a fan of other distros like nixos and alpine</p>
 
