@@ -7,7 +7,7 @@
 
   <p><samp>Unfortunately, I had to ditch Fedora Linux for Tiny11 in order to play Fortnite <b>:D</b></samp></p>
 
-  <p><samp>I'm also well-known for creating Civil Proxy by hand & with Claude Code.</samp></p>
+  <p><samp>I'm also well-known for creating Civil Proxy by hand and with Claude Code.</samp></p>
 
   <p><samp><i>Just to put it out there, I've gotten pinged a couple times about my work at Civil Network, including by</i> <b><a href="https://github.com/not-amplify">Amplify</a></b> <i>from Night Network</i></samp>:</p>
 
@@ -15,7 +15,7 @@
 
   <p><samp>I currently go to the Benson Polytechnic HS in the city of Portland.</samp></p>
 
-  <p><samp>Here some are the features I've implemented in Civil Proxy (some of them aren't published yet):</samp></p>
+  <p><samp>Here are some of the features I've implemented in Civil Proxy (some of them aren't published yet):</samp></p>
 
   <div align="center">
     <p><img width="20px" height="20px" src="https://cliply.co/wp-content/uploads/2021/03/372103860_CHECK_MARK_400px.gif"> A filter checker for every major vendor company, an open-source alternative to <a href="https://discord.com/users/1340857806177177760">Solar</a></p>
