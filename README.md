@@ -9,7 +9,7 @@
 
   <p><samp>I'm also well-known for creating Civil Proxy by hand and with Claude Code.</samp></p>
 
-  <p><samp><i>Just to put it out there, I've gotten pinged a couple times about my work at Civil Network, including by</i> <b><a href="https://github.com/not-amplify">Amplify</a></b> <i>from Night Network</i></samp>:</p>
+  <p><samp><i>Just to put it out there, I've been pinged a couple times about my work at Civil Network, including by</i> <b><a href="https://github.com/not-amplify">Amplify</a></b> <i>from Night Network</i></samp>:</p>
 
   <kbd><img src="./ping.png"></kbd>
 
