@@ -1,6 +1,6 @@
 ### Quartinal (Jasper)
 
-**Software Developer and SOLO Lead Developer at Civil Network**
+**Software Developer and SOLO Lead at Civil Network**
 
 - 15 Years Old (Freshman)
 - Cisgender and Heterosexual
